@@ -1,104 +1,71 @@
+/* 기본 설정 */
 body {
-    background-color: #3b1b6f;
-    font-family: 'Pretendard', sans-serif;
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #5b2386;
     color: #fff;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* 레이아웃 (모바일) */
 .container {
-    max-width: 400px;
+    width: 330px;
     margin: 0 auto;
-    padding: 24px 16px;
-    text-align: center;
+    padding: 35px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
 }
 
-/* header */
-.header img {
-    width: 240px;
-    margin-bottom: 16px;
-}
-
-.quote {
-    font-size: 14px;
-    opacity: 0.9;
-}
-
-/* intro */
-.intro {
-    margin: 32px 0;
-    line-height: 1.6;
-}
-
-/* input section */
-.input-section {
-    margin-bottom: 32px;
-}
-
-.input-group {
-    margin-bottom: 16px;
-}
-
-.input-group input {
-    width: 140px;
-    padding: 8px;
-    border-radius: 6px;
-    border: none;
-    margin: 0 6px;
-    text-align: center;
-}
-
-.calculate-btn {
-    background-color: #f5df4d;
-    color: #3b1b6f;
-    border: none;
-    border-radius: 12px;
-    padding: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    margin-top: 16px;
-}
-
-/* 결과 영역 (처음엔 숨김) */
-.result-section {
-    display: none;
-    margin: 32px 0;
-    line-height: 1.6;
-}
-
-.result-section strong {
-    font-size: 20px;
-}
-
-/* 하단 버튼 */
+/* 버튼 영역 */
 .button-section {
     display: flex;
-    gap: 8px;
-    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
 }
 
-.go-btn {
-    background-color: #f5df4d;
-    color: #3b1b6f;
-    border: none;
-    padding: 12px 16px;
-    border-radius: 8px;
+.go-btn,
+.share-btn {
+    padding: 12px 20px;
+    border-radius: 12px;
+    background-color: #fcee21;
+    color: #5b2386;
     font-weight: bold;
+    text-align: center;
 }
 
 .share-btn {
     background-color: #fff;
-    color: #3b1b6f;
     border: none;
-    padding: 12px 16px;
-    border-radius: 8px;
-    ont-weight: bold;
+    cursor: pointer;
 }
 
-/* footer */
+/* 푸터 */
 .footer {
-    margin-top: 48px;
+    text-align: center;
     font-size: 12px;
-    opacity: 0.6;
+    line-height: 1.4;
+    color: #ccc;
 }
+
+.footer img {
+    margin: 0 auto 12px;
+}
+
+
+/* 모달 */
 
 /* 기본 숨김 */
 .modal {
@@ -108,7 +75,7 @@ body {
     z-index: 1000;
 }
 
-/* 타겟되면 보이기 */
+/* 타겟되면 노출 */
 .modal:target {
     display: block;
 }
@@ -120,18 +87,58 @@ body {
     background: rgba(0, 0, 0, 0.6);
 }
 
-/* 콘텐츠 */
+/* 모달 콘텐츠 */
 .modal-content {
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
     background: #fff;
-    color: #5b2386;
+    color: #5b2386; /* ⭐ 글씨색 문제 해결 */
     padding: 24px;
     border-radius: 16px;
     width: 90%;
-    max-width: 320px;
+    max-width: 300px;
     text-align: center;
 }
 
+.modal-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.modal-text {
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.modal-close-btn {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 12px;
+    background: #fcee21;
+    color: #5b2386;
+    font-weight: bold;
+}
+
+
+/* 데스크탑 */
+@media (min-width: 1024px) {
+    .container {
+        width: 771px;
+        padding: 0;
+        gap: 160px;
+    }
+
+    .button-section {
+        flex-direction: row;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .modal-content {
+        max-width: 360px;
+    }
+}
