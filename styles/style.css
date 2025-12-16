@@ -28,7 +28,105 @@ a {
     gap: 70px;
 }
 
-/* 버튼 영역 */
+/* 헤더 */
+.header {
+    width: 100%;
+    max-width: 800%;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px; 
+}
+
+.header p {
+    margin-top: 24px;
+    white-space: nowrap;
+    font-size: 22px;
+    color: #F5DF4D;
+}
+
+@media (min-width: 1024px) {
+    .header p {
+        font-size: 36px;
+    }
+}
+
+/* 설명 영역 */
+.intro {
+    position: relative;
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.intro p {
+    text-align: center;
+    line-height: 1.6;
+}
+
+.intro p strong {
+    font-size: clamp(18px, 4vw, 24px);
+    font-weight: 700;
+}
+
+.quote-left,
+.quote-right {
+    width: 40px;
+    height: auto;
+    position: absolute;
+    top: 20px;
+}
+
+.quote-left {
+    left: 50px;
+}
+
+.quote-right {
+    right: 50px;
+}
+
+/* 입력 영역 */
+.input-section {
+    padding: 20px;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+    font-size: 16px;
+    max-width: 100%;
+}
+
+.input-group input {
+    width: 200px;
+    height: 48px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    padding: 0 16px;
+    ont-size: 16px;
+    text-align: center;
+    color: #333;
+}
+
+.input-group input::placeholder {
+    color: #bdbdbd;
+}
+
+.input-group input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #fcee21;
+}
+
 .button-section {
     display: flex;
     flex-direction: column;
@@ -142,3 +240,25 @@ a {
         max-width: 360px;
     }
 }
+
+/* 간격, 정렬*/
+section {
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    line-height: 1.6;
+    letter-spacing: -0.02em;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.input-group span {
+    line-height: 48px;
+}
+
