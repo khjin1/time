@@ -20,7 +20,8 @@ a {
 
 /* 레이아웃 (모바일) */
 .container {
-    width: 330px;
+    max-width: 330px;
+    width: 100%;
     margin: 0 auto;
     padding: 35px 15px;
     display: flex;
@@ -31,7 +32,7 @@ a {
 /* 헤더 */
 .header {
     width: 100%;
-    max-width: 800%;
+    max-width: 800px;
     margin: 0 auto;
     text-align: center;
     display: flex;
@@ -97,6 +98,7 @@ a {
 
 .input-group {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
@@ -106,16 +108,28 @@ a {
     max-width: 100%;
 }
 
+.input-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
 .input-group input {
-    width: 200px;
+    width: 220px;
     height: 48px;
     background-color: #ffffff;
     border: none;
-    border-radius: 12px;
+    border-radius: 16px;
     padding: 0 16px;
-    ont-size: 16px;
+    font-size: 16px;
     text-align: center;
     color: #333;
+}
+
+.desc {
+    width: 100%;
+    text-align: center; 
+    color: #fff;
 }
 
 .input-group input::placeholder {
@@ -192,7 +206,7 @@ a {
     left: 50%;
     transform: translate(-50%, -50%);
     background: #fff;
-    color: #5b2386; /* ⭐ 글씨색 문제 해결 */
+    color: #5b2386;
     padding: 24px;
     border-radius: 16px;
     width: 90%;
@@ -221,6 +235,14 @@ a {
     font-weight: bold;
 }
 
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+}
+
 
 /* 데스크탑 */
 @media (min-width: 1024px) {
@@ -239,6 +261,10 @@ a {
     .modal-content {
         max-width: 360px;
     }
+
+    .input-group {
+        flex-direction: row;
+    }
 }
 
 /* 간격, 정렬*/
@@ -250,12 +276,6 @@ section {
 body {
     line-height: 1.6;
     letter-spacing: -0.02em;
-}
-
-.input-group {
-    display: flex;
-    align-items: center;
-    gap: 8px;
 }
 
 .input-group span {

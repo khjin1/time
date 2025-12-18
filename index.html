@@ -8,7 +8,7 @@
         <link rel="stylesheet" href="./styles/style.css" />
     </head>
     <body>
-        <div class="container">
+        <div class="container" role="document">
 
     <!-- 헤더 -->
     <header class="header">
@@ -39,14 +39,15 @@
         <section class="input-section">
             <div class="input-group">
                 <span>나는</span>
-                <input type="text" placeholder="예: 프로그래밍" />
-                <span>전문가가 될 것이다.</span>
+                <label for="field" class="sr-only">전문 분야</label>
+                <input id="field" type="text" placeholder="예: 프로그래밍" />
+                <span class="desc">전문가가 될 것이다.</span>
             </div>
 
             <div class="input-group">
                 <span>그래서 앞으로 매일 하루에</span>
                 <input type="number" placeholder="예: 5" />
-                <span>시간씩 훈련할 것이다.</span>
+                <span class="desc">시간씩 훈련할 것이다.</span>
             </div>
 
             <button class="calculate-btn">
@@ -65,7 +66,7 @@
 
         <!-- 하단 버튼 -->
         <section class="button-section">
-            <a href="#modal" class="go-btn">훈련하러 가기 GO! GO!</a>
+            <a href="#modal" class="go-btn" role="button">훈련하러 가기 GO! GO!</a>
             <button class="share-btn">공유하기</button>
         </section>
 
@@ -93,7 +94,9 @@
             <img src="./images/라이캣-img.png" alt="응원하는 라이캣" />
 
             <!-- 모달창 닫기 버튼-->
-            <a href="#" class="modal-close-btn">종료하고 진짜 훈련하러 가기 GO! GO!</a>
+            <a href="#" aria-label="모달 닫기" class="modal-close-btn">
+                종료하고 진짜 훈련하러 가기 GO! GO!
+            </a>
 
             <!-- 모달창 열기 버튼 -->
             <!-- <a href="#modal" class="go-btn">훈련하러 가기 GO! GO!</a> -->
